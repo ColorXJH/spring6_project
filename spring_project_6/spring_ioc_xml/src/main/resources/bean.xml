@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="user" class="com.color.xjh.spring_ioc_xml.User">
+
+    </bean>
+    <!--@autowired:按照类型匹配 相同则按照名称收窄；更加明确：@Qualifier("user2")  如果想根据名称查找可以直接使用@Resource注解 JSR-->
+    <!--<bean id="user2" class="com.color.xjh.spring_ioc_xml.User">
+    </bean>-->
+
+    <bean id="userDaoImpl1" class="com.color.xjh.spring_ioc_xml.UserDaoImpl1">
+
+    </bean>
+    <bean id="userDaoImpl2" class="com.color.xjh.spring_ioc_xml.UserDaoImpl2">
+
+    </bean>
+
+    <!--<bean id="student" class="com.color.xjh.spring_ioc_xml.Student">
+        <property name="name" value="color_xjh"/>
+        <property name="age" value="25"/>
+    </bean>-->
+
+    <bean id="student2" class="com.color.xjh.spring_ioc_xml.Student">
+        <constructor-arg name="name" value="color"/>
+        <constructor-arg name="age" value="28"/>
+    </bean>
+</beans>

@@ -9,6 +9,10 @@ package com.color.xjh;
  */
 public class User {
 
+    private String name;
+
+    private Person person;
+
     public User(){
         System.out.println("User--first");
     }
