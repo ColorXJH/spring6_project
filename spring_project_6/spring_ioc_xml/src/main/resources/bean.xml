@@ -17,13 +17,24 @@
 
     </bean>
 
-    <!--<bean id="student" class="com.color.xjh.spring_ioc_xml.Student">
-        <property name="name" value="color_xjh"/>
+    <bean id="student" class="com.color.xjh.spring_ioc_xml.Student">
+        <!--<property name="name" value="color_xjh"/>-->
         <property name="age" value="25"/>
-    </bean>-->
+        <!--<property name="name">
+            <null></null>
+        </property>-->
+    </bean>
 
     <bean id="student2" class="com.color.xjh.spring_ioc_xml.Student">
-        <constructor-arg name="name" value="color"/>
+        <!--<constructor-arg name="name" value="color"/>-->
         <constructor-arg name="age" value="28"/>
+        <!--<constructor-arg name="age">
+            <null></null>
+        </constructor-arg>-->
+        <!--<constructor-arg name="name" value="&lt;&gt;"/>-->
+        <constructor-arg name="name">
+            <value><![CDATA[这里随便些什么a<b]]></value>
+        </constructor-arg>
     </bean>
+
 </beans>
